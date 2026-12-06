@@ -1,8 +1,12 @@
 
-/* =====================================
-   PORTFOLIO - PRENELLLIA ONKINKALI
-   THEME : BLANC CASSE ET BORDEAUX
-===================================== */
+/* =========================================
+   CARNET DE COMPETENCES
+   PRENELLLIA ONKINKALI NSONGO
+   ESAIP - RESEAUX ET CYBERSECURITE
+   THEME : BORDEAUX ET BLANC CASSE
+========================================= */
+
+/* VARIABLES */
 
 :root {
     --bordeaux: #762d43;
@@ -12,7 +16,10 @@
     --white: #ffffff;
     --text: #333039;
     --muted: #77717a;
+    --shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
 }
+
+/* REINITIALISATION */
 
 * {
     margin: 0;
@@ -37,30 +44,34 @@ img {
     max-width: 100%;
 }
 
-/* NAVIGATION */
+
+/* =========================================
+   NAVIGATION
+========================================= */
 
 header {
-    background: rgba(255,255,255,0.97);
+    background: rgba(255, 255, 255, 0.97);
     position: sticky;
     top: 0;
     z-index: 100;
-    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
 }
 
 .navbar {
-    max-width: 1250px;
+    max-width: 1300px;
     margin: auto;
-    padding: 18px 35px;
+    padding: 18px 30px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 25px;
+    gap: 20px;
 }
 
 .logo {
     font-size: 30px;
     font-weight: 800;
     color: var(--bordeaux);
+    flex-shrink: 0;
 }
 
 .logo span {
@@ -70,13 +81,14 @@ header {
 .nav-links {
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
     list-style: none;
-    gap: 22px;
+    gap: 18px;
 }
 
 .nav-links a {
-    font-size: 13px;
-    font-weight: 600;
+    font-size: 12px;
+    font-weight: 650;
     transition: 0.3s;
 }
 
@@ -84,7 +96,10 @@ header {
     color: var(--bordeaux);
 }
 
-/* ACCUEIL */
+
+/* =========================================
+   ACCUEIL
+========================================= */
 
 .hero {
     min-height: 650px;
@@ -92,7 +107,7 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 65px;
+    gap: 60px;
     background: linear-gradient(120deg, #faf8f5, #f0e5e7);
 }
 
@@ -136,7 +151,10 @@ header {
     margin-top: 30px;
 }
 
-/* BOUTONS */
+
+/* =========================================
+   BOUTONS
+========================================= */
 
 .btn-primary,
 .btn-secondary {
@@ -166,7 +184,10 @@ header {
     background: var(--rose);
 }
 
-/* PHOTO */
+
+/* =========================================
+   PHOTO PROFESSIONNELLE
+========================================= */
 
 .hero-photo {
     width: 340px;
@@ -175,7 +196,7 @@ header {
     border-radius: 170px 170px 15px 15px;
     overflow: hidden;
     border: 6px solid white;
-    box-shadow: 0 18px 45px rgba(81,32,51,0.18);
+    box-shadow: 0 18px 45px rgba(81, 32, 51, 0.18);
 }
 
 .hero-photo img {
@@ -186,7 +207,10 @@ header {
     display: block;
 }
 
-/* SECTIONS */
+
+/* =========================================
+   SECTIONS GENERALES
+========================================= */
 
 .section {
     max-width: 1150px;
@@ -217,7 +241,10 @@ header {
     margin-bottom: 20px;
 }
 
-/* INFORMATIONS */
+
+/* =========================================
+   INFORMATIONS PERSONNELLES
+========================================= */
 
 .info-grid {
     display: grid;
@@ -230,7 +257,7 @@ header {
     background: white;
     padding: 25px;
     border-radius: 9px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+    box-shadow: var(--shadow);
 }
 
 .info-card span {
@@ -250,7 +277,10 @@ header {
     font-size: 14px;
 }
 
-/* FORMATION */
+
+/* =========================================
+   FORMATION
+========================================= */
 
 .timeline {
     border-left: 2px solid var(--bordeaux);
@@ -264,7 +294,7 @@ header {
     padding: 28px;
     border-radius: 8px;
     position: relative;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+    box-shadow: var(--shadow);
 }
 
 .timeline-card::before {
@@ -294,14 +324,18 @@ header {
     margin-bottom: 10px;
 }
 
-/* EXPERIENCES */
+
+/* =========================================
+   EXPERIENCES PROFESSIONNELLES
+========================================= */
 
 .experience-card {
     background: white;
     padding: 35px;
     border-radius: 10px;
     border-left: 4px solid var(--bordeaux);
-    box-shadow: 0 8px 30px rgba(0,0,0,0.04);
+    box-shadow: var(--shadow);
+    margin-bottom: 25px;
 }
 
 .experience-card h3 {
@@ -320,11 +354,18 @@ header {
     margin: 15px 0;
 }
 
+.experience-card li {
+    margin-bottom: 7px;
+}
+
 .subheading {
     margin-top: 25px;
 }
 
-/* PROJETS */
+
+/* =========================================
+   PROJETS ACADEMIQUES
+========================================= */
 
 .project-grid {
     display: grid;
@@ -336,13 +377,13 @@ header {
     background: white;
     padding: 30px;
     border-radius: 10px;
-    box-shadow: 0 8px 25px rgba(0,0,0,0.04);
+    box-shadow: var(--shadow);
     transition: 0.3s;
 }
 
 .project-card:hover {
     transform: translateY(-6px);
-    box-shadow: 0 12px 30px rgba(118,45,67,0.12);
+    box-shadow: 0 12px 30px rgba(118, 45, 67, 0.12);
 }
 
 .project-number {
@@ -356,27 +397,66 @@ header {
     margin: 10px 0 15px;
 }
 
+.project-card h4 {
+    color: var(--dark);
+    margin-top: 20px;
+}
+
 .project-card p {
     color: var(--muted);
     font-size: 14px;
     margin-bottom: 15px;
 }
 
-/* ENGAGEMENTS */
 
-.engagement-note {
-    margin-top: 30px;
-    padding: 25px;
-    background: var(--rose);
-    border-radius: 8px;
+/* =========================================
+   COMPETENCES
+========================================= */
+
+.category-title {
+    color: var(--bordeaux);
+    font-size: 23px;
+    margin: 45px 0 20px;
 }
 
-.engagement-note h3 {
-    color: var(--dark);
-    margin-bottom: 10px;
+.category-description {
+    color: var(--muted);
+    margin-bottom: 20px;
 }
 
-/* TAGS */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.skill-card {
+    background: white;
+    padding: 28px;
+    border-radius: 9px;
+    border-bottom: 3px solid var(--bordeaux);
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-5px);
+}
+
+.skill-card h3 {
+    color: var(--bordeaux);
+    margin-bottom: 12px;
+}
+
+.skill-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* =========================================
+   TAGS DE COMPETENCES
+========================================= */
 
 .tags {
     display: flex;
@@ -395,45 +475,116 @@ header {
     font-weight: 600;
 }
 
-/* COMPETENCES */
 
-.skills-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
+/* =========================================
+   MES AMBITIONS
+========================================= */
+
+.ambition-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
 }
 
-.skill-card {
+.ambition-intro {
     background: white;
-    padding: 28px;
+    padding: 35px;
+    border-radius: 10px;
+    border-left: 4px solid var(--bordeaux);
+    box-shadow: var(--shadow);
+}
+
+.ambition-label {
+    color: var(--bordeaux);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.ambition-intro h3 {
+    color: var(--dark);
+    font-size: 27px;
+    margin: 15px 0;
+}
+
+.ambition-intro p {
+    color: var(--muted);
+    margin-bottom: 15px;
+}
+
+.ambition-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.ambition-card {
+    background: white;
+    padding: 25px;
     border-radius: 9px;
-    border-bottom: 3px solid var(--bordeaux);
-    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+    box-shadow: var(--shadow);
     transition: 0.3s;
 }
 
-.skill-card:hover {
+.ambition-card:hover {
     transform: translateY(-5px);
 }
 
-.skill-card h3 {
+.ambition-card h4 {
     color: var(--bordeaux);
     margin-bottom: 12px;
 }
 
-.skill-card p {
+.ambition-card p {
     color: var(--muted);
     font-size: 14px;
 }
 
-/* CV ET CONTACT */
+.ambition-conclusion {
+    background: var(--dark);
+    color: white;
+    padding: 28px;
+    border-radius: 9px;
+    text-align: center;
+}
 
-.cv-section,
+
+/* =========================================
+   ENGAGEMENTS BENEVOLES
+========================================= */
+
+.engagement-note {
+    background: #f8f1f3;
+    border-left-color: #c58b9d;
+}
+
+.engagement-note h3 {
+    color: var(--dark);
+}
+
+
+/* =========================================
+   CV
+========================================= */
+
+.cv-section {
+    text-align: center;
+}
+
+.cv-section p {
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   CONTACT
+========================================= */
+
 .contact-section {
     text-align: center;
 }
 
-.cv-section p,
 .contact-section p {
     color: var(--muted);
     margin-bottom: 25px;
@@ -445,7 +596,10 @@ header {
     font-weight: 600;
 }
 
-/* FOOTER */
+
+/* =========================================
+   PIED DE PAGE
+========================================= */
 
 footer {
     background: var(--dark);
@@ -464,22 +618,24 @@ footer p {
     color: #d8b9c4;
 }
 
-/* RESPONSIVE */
 
-@media (max-width: 950px) {
+/* =========================================
+   RESPONSIVE - TABLETTES
+========================================= */
+
+@media (max-width: 1050px) {
 
     .navbar {
         flex-direction: column;
     }
 
-    .hero {
-        flex-direction: column;
-        text-align: center;
-        padding: 70px 25px;
+    .nav-links {
+        gap: 13px;
     }
 
-    .hero-buttons {
-        justify-content: center;
+    .hero {
+        padding: 70px 6%;
+        gap: 35px;
     }
 
     .hero-photo {
@@ -487,33 +643,49 @@ footer p {
         height: 380px;
     }
 
-    .project-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .skills-grid {
+    .project-grid,
+    .skills-grid,
+    .ambition-details {
         grid-template-columns: repeat(2, 1fr);
     }
 
 }
 
-@media (max-width: 600px) {
+
+/* =========================================
+   RESPONSIVE - TELEPHONES
+========================================= */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        padding: 15px;
+    }
 
     .nav-links {
-        justify-content: center;
-        gap: 12px;
+        gap: 10px;
     }
 
     .nav-links a {
-        font-size: 12px;
+        font-size: 11px;
     }
 
     .hero {
+        flex-direction: column;
+        text-align: center;
         padding: 55px 20px;
     }
 
     .hero h1 {
         font-size: 37px;
+    }
+
+    .hero h2 {
+        font-size: 17px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
     }
 
     .hero-photo {
@@ -531,12 +703,21 @@ footer p {
 
     .project-grid,
     .skills-grid,
-    .info-grid {
+    .info-grid,
+    .ambition-details {
         grid-template-columns: 1fr;
     }
 
     .experience-card {
         padding: 24px;
+    }
+
+    .ambition-intro {
+        padding: 25px;
+    }
+
+    .ambition-intro h3 {
+        font-size: 22px;
     }
 
     .alternate {
